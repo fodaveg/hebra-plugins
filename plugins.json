@@ -8,7 +8,13 @@
       "author": "fodaveg",
       "repo": "fodaveg/jdex-manager",
       "icon": "folder-tree",
-      "platforms": ["macos", "ios", "linux", "windows", "web"],
+      "platforms": [
+        "macos",
+        "ios",
+        "linux",
+        "windows",
+        "web"
+      ],
       "ageRating": "4+",
       "homepage": "https://github.com/fodaveg/jdex-manager",
       "issues": "https://github.com/fodaveg/jdex-manager/issues",
@@ -21,7 +27,13 @@
       "author": "fodaveg",
       "repo": "fodaveg/tyrian-companion",
       "icon": "compass",
-      "platforms": ["macos", "ios", "linux", "windows", "web"],
+      "platforms": [
+        "macos",
+        "ios",
+        "linux",
+        "windows",
+        "web"
+      ],
       "ageRating": "4+",
       "homepage": "https://github.com/fodaveg/tyrian-companion",
       "issues": "https://github.com/fodaveg/tyrian-companion/issues",
@@ -34,11 +46,33 @@
       "author": "fodaveg",
       "repo": "fodaveg/hebra-mantenimiento",
       "icon": "circle-check",
-      "platforms": ["macos", "ios", "linux", "windows", "web"],
+      "platforms": [
+        "macos",
+        "ios",
+        "linux",
+        "windows",
+        "web"
+      ],
       "ageRating": "4+",
       "homepage": "https://github.com/fodaveg/hebra-mantenimiento",
       "issues": "https://github.com/fodaveg/hebra-mantenimiento/issues",
       "signingKey": "RWRBYHMCiJMoGjqUSa6JHPzM9b7n4RxpTKII/EYu/mEnc/O3qxWIWOes"
+    },
+    {
+      "id": "especulador",
+      "name": "Especulador",
+      "description": "Specs de producto y técnicas con un chat que entrevista y actualiza la nota en vivo.",
+      "author": "fodaveg",
+      "repo": "fodaveg/especulador",
+      "icon": "sparkles",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "ageRating": "4+",
+      "homepage": "https://github.com/fodaveg/especulador",
+      "issues": "https://github.com/fodaveg/especulador/issues",
+      "signingKey": "RWRDChSt8ZWbMpdEoUiiH6/L/4lkW2AHLlaWOByVx/sN0+j04biD06OD"
     }
   ]
 }
